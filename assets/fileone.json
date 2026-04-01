@@ -1,0 +1,45 @@
+{
+  "coord": {
+    "lon": 31.2497,
+    "lat": 30.0626
+  },
+  "weather": [
+    {
+      "id": 803,
+      "main": "Clouds",
+      "description": "غيوم متناثرة",
+      "icon": "04n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 296.57,
+    "feels_like": 295.57,
+    "temp_min": 296.16,
+    "temp_max": 296.57,
+    "pressure": 1011,
+    "humidity": 23,
+    "sea_level": 1011,
+    "grnd_level": 1006
+  },
+  "visibility": 6000,
+  "wind": {
+    "speed": 7.72,
+    "deg": 60
+  },
+  "clouds": {
+    "all": 75
+  },
+  "dt": 1774983138,
+  "sys": {
+    "type": 1,
+    "id": 2514,
+    "country": "EG",
+    "sunrise": 1774928745,
+    "sunset": 1774973546
+  },
+  "timezone": 7200,
+  "id": 360630,
+  "name": "القاهرة",
+  "cod": 200
+}
